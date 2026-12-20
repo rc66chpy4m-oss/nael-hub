@@ -2,7 +2,7 @@
    NAËL HUB — Logique complète (Appareil, Rappels, Offline & Google Drive v3)
    ========================================================================== */
 
-const GOOGLE_CLIENT_ID = "TON_CLIENT_ID_ICI";
+const GOOGLE_CLIENT_ID = "390991228161-j53qk0ak7vjf9amshn07gf0atk7ral2j.apps.googleusercontent.com";
 
 const DRIVE_SCOPE = "https://www.googleapis.com/auth/drive.file";
 const DRIVE_FILENAME = "nael_hub_data.json";
